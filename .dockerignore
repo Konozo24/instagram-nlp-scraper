@@ -1,0 +1,27 @@
+# Git
+.git
+.gitignore
+
+# Python virtual environment and local caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local configuration & environment secrets (Render will inject these via its dashboard)
+.env
+.env.local
+
+# Local session generation tools and test data logs
+get_session.py
+session.json
+*.log
+
+# Docker/IDE settings
+.dockerignore
+Dockerfile
+.vscode/
+.idea/

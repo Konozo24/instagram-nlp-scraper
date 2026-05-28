@@ -1,0 +1,14 @@
+# Local Credentials
+.env
+
+# Virtual Environment & Python Caches
+venv/
+__pycache__/
+.pytest_cache/
+
+# Local Utilities & Scratchpads
+get_session.py
+
+# OS Trash
+.DS_Store
+Thumbs.db
